@@ -58,3 +58,11 @@
 #     Нужно сдать в багаж
 
 # Решение
+dlinna = int(input("Длинна: "))
+shirina = int(input("Ширина: "))
+visota = int(input("Высота: "))
+ves = float(input("Вес: "))
+if dlinna <= 55 and shirina <= 40 and visota <= 20 and ves <= 10:
+    print("Можно взять в салон")
+else:
+    print("Нужно сдать в багаж")
