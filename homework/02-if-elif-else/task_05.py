@@ -34,3 +34,12 @@
 #     Батарея заряжена
 
 # Решение
+charge = int(input("Зараяд, %: "))
+if charge <= 15:
+    print("Critical charge")
+elif charge <= 50:
+    print("Low charge")
+elif charge <= 99:
+    print("Normal charge")
+else:
+    print("Full charge")
