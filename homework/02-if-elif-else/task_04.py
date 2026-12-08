@@ -51,3 +51,13 @@
 #     Опоздание на 3 ч
 
 # Решение
+start = int(input("Начало интервала: "))
+end = int(input("Конец интервала: "))
+hour_zakaza = int(input("Курьер приехал: "))
+if start <= hour_zakaza <= end:
+    print("Вовремя")
+elif hour_zakaza < start:
+    print("Раньше интервала")
+else:
+    delay = hour_zakaza - end
+    print("Опоздание на", delay, "ч")
