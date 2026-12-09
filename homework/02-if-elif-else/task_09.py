@@ -50,3 +50,16 @@
 #     Треугольник не существует
 
 # Решение
+side1 = int(input("Сторона a: "))
+side2 = int(input("Сторона b: "))
+side3 = int(input("Сторона c: "))
+
+if side1 + side2 > side3 and side1 + side3 > side2 and side3 + side2 > side1:
+    if side1 == side2 == side3:
+        print("Равносторонний")
+    elif side1 == side2 or side1 == side3 or side2 == side3:
+        print("Равнобедренный")
+    else:
+        print("Разносторонний")
+else:
+    print("Треугольник не существует")
