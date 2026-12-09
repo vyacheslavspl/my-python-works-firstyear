@@ -43,3 +43,17 @@
 #     К оплате: 170 руб.
 
 # Решение
+sub = input("Подписка есть (да/нет): ")
+times = int(input("Длительность поездки, мин: "))
+subda = 30
+subnet = 50
+if sub == "да" and times <= 30:
+    print("Поездка входит в подписку")
+elif sub == "да" and times > 30:
+    price = times - subda 
+    price *= 5
+    print("К оплате:", price, "руб.")
+else:
+    price = times * 8
+    price += subnet
+    print("К оплате:", price, "руб.")
