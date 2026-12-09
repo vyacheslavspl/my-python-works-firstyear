@@ -39,7 +39,7 @@ password = input("Пароль: ")
 length = len(password)
 if 8 <= length <= 11:
     print("Средний пароль")
-elif length >= 12:
+elif length >= 12: #change if on elif for correct 
     print("Надёжный пароль")
 else:
     print("Слабый пароль")
