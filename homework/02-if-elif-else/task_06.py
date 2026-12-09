@@ -43,3 +43,14 @@
 #     Кешбэк: 0.00 руб.
 
 # Решение
+product = input("Выберите:" )
+summa = float(input("Сумма покупки, руб: "))
+if product == "азс":
+    cashback = summa * 0.05
+elif product == "аптека":
+    cashback = summa * 0.03
+elif product == "супермаркеты":
+    cashback = summa * 0.01
+else:
+    cashback = 0
+print(f"Кешбэк: {cashback:.2f} руб.")
