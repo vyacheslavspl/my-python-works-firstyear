@@ -45,15 +45,18 @@
 # Решение
 sub = input("Подписка есть (да/нет): ")
 times = int(input("Длительность поездки, мин: "))
-subda = 30
-subnet = 50
-if sub == "да" and times <= 30:
-    print("Поездка входит в подписку")
-elif sub == "да" and times > 30:
-    price = times - subda 
-    price *= 5
-    print("К оплате:", price, "руб.")
+
+free_minutes = 30
+start_price = 50
+sub_rate = 5
+normal_rate = 8
+
+if sub == "да":
+    if times <= free_minutes:
+        print("Поездка входит в подписку")
+    else:
+        price = (times - free_minutes) * sub_rate
+        print("К оплате:", price, "руб.")
 else:
-    price = times * 8
-    price += subnet
+    price = start_price + times * normal_rate
     print("К оплате:", price, "руб.")

@@ -51,17 +51,18 @@
 #     Штраф: 5000 руб.
 
 # Решение
-normspeed = int(input(""))
-zavisilspeed = int(input(""))
+normspeed = int(input("Разрешённая скорость, км/ч: "))
+zavisilspeed = int(input("Фактическая скорость, км/ч: "))
 straf = zavisilspeed - normspeed
+
 if straf <= 20:
-    print("Штраф: 0 руб")
+    print("Штраф: 0 руб.")
 elif 21 <= straf <= 40:
-    print("Штраф: 750 руб")
+    print("Штраф: 750 руб.")
 elif 41 <= straf <= 60:
-    print("Штраф: 1500 руб ")
+    print("Штраф: 1500 руб.")
 elif 61 <= straf <= 80:
-    print("Штраф: 2500 руб")
-elif straf >= 81:
-    print("Штраф: 5000 руб")
+    print("Штраф: 2500 руб.")
+else:
+    print("Штраф: 5000 руб.")
 

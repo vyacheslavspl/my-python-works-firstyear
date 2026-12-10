@@ -34,10 +34,11 @@
 #     Снизьте давление
 
 # Решение
-zamer = float(input("Давление, бар:  "))
+zamer = float(input("Давление, бар: "))
+
 if 2.2 <= zamer <= 2.5:
     print("Давление в норме")
-elif zamer <= 2.1:
+elif zamer < 2.2:
     print("Подкачайте шины")
-elif zamer >= 2.6:
+elif zamer > 2.5:
     print("Снизьте давление")

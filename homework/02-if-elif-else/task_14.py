@@ -60,3 +60,22 @@
 #     Ошибка ввода
 
 # Решение
+srok = input("Сдана в срок (да/нет): ")
+ball = int(input("Баллы: "))
+
+if ball < 0 or ball > 10:
+    print("Ошибка ввода")
+elif srok =="да":
+    if 9 <= ball <= 10:
+        print("Оценка: 5 ")
+    elif 7 <= ball <= 8:
+        print("Оценка: 4 ")
+    elif 5 <= ball <= 6:
+        print("Оценка: 3 ")
+    else:
+        print("Не зачет")
+else:
+    if ball >= 5:
+        print("Оценка: 3")
+    else:
+        print("Работа не зачтена")
