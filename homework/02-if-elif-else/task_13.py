@@ -47,3 +47,16 @@
 #     Отпуск согласован
 
 # Решение
+otrabotano = int(input("Отработано месяцев: "))
+zapros = int(input("Дней отпуска: "))
+dostupno = otrabotano * 28 // 12
+
+if otrabotano < 6:
+    print("Отпуск пока недоступен")
+else:
+    print("Доступно дней:", dostupno)
+    if zapros <= dostupno:
+        print("Отпуск согласован")
+    else:
+        print("Не хватает дней: ", zapros - dostupno)
+
